@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Proposta comercial de sistema de atendimentos com I.A.">
+<title>Proposta Comercial</title>
+<style>
+  :root {
+    --fundo: #fbf8fd;
+    --branco: #ffffff;
+    --roxo: #5b2a86;
+    --roxo-escuro: #2f1747;
+    --rosa: #b8256e;
+    --rosa-claro: #fce8f2;
+    --lilas: #f1e9f8;
+    --texto: #3d3548;
+    --borda: #e6dcef;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.65;
+  }
+  .container { width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0; }
+  h1, h2, h3 { color: var(--roxo-escuro); line-height: 1.25; }
+  h1 { font-size: clamp(2rem, 5vw, 3.1rem); letter-spacing: -0.02em; max-width: 780px; margin: 0 auto 20px; }
+  h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); margin-bottom: 14px; }
+  h3 { font-size: 1.12rem; margin-bottom: 8px; }
+  .rotulo {
+    display: inline-block; color: var(--rosa); font-size: 0.8rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 12px;
+  }
+  .intro { max-width: 680px; font-size: 1.05rem; }
+
+  /* Topo */
+  .hero { text-align: center; padding: 96px 0; background: linear-gradient(160deg, var(--lilas), var(--rosa-claro)); }
+  .hero p { max-width: 600px; margin: 0 auto 34px; font-size: 1.1rem; }
+
+  .botao {
+    display: inline-block; padding: 15px 34px; border-radius: 8px; font-weight: 600;
+    text-decoration: none; background: var(--roxo); color: #fff; border: 2px solid var(--roxo);
+    transition: background .2s, border-color .2s;
+  }
+  .botao:hover { background: var(--roxo-escuro); border-color: var(--roxo-escuro); }
+  .botao.contorno { background: transparent; color: var(--roxo); }
+  .botao.contorno:hover { background: var(--lilas); }
+  .botao:focus-visible { outline: 3px solid var(--rosa); outline-offset: 3px; }
+
+  /* Grades e cartões */
+  .grade { display: grid; gap: 20px; margin-top: 36px; }
+  .grade.tres { grid-template-columns: repeat(3, 1fr); }
+  .grade.duas { grid-template-columns: repeat(2, 1fr); }
+  .cartao { background: var(--branco); border: 1px solid var(--borda); border-radius: 12px; padding: 28px; }
+  .necessidade .cartao { border-top: 4px solid var(--rosa); }
+  .solucoes { background: var(--lilas); }
+  .numero {
+    display: flex; align-items: center; justify-content: center; width: 38px; height: 38px;
+    border-radius: 50%; background: var(--rosa-claro); color: var(--rosa); font-weight: 700; margin-bottom: 16px;
+  }
+
+  /* Investimento */
+  .preco { text-align: center; padding: 38px 28px; }
+  .valor { display: block; font-size: 2.5rem; font-weight: 700; color: var(--roxo); margin: 10px 0; white-space: nowrap; }
+  .prazo {
+    margin-top: 20px; background: var(--rosa-claro); border-radius: 12px; padding: 20px;
+    text-align: center; color: var(--roxo-escuro); font-size: 1.1rem;
+  }
+
+  /* Contato */
+  .contato { text-align: center; border-top: 1px solid var(--borda); }
+  .contato .intro { margin: 0 auto 30px; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+  footer { background: var(--roxo-escuro); color: #e9def2; text-align: center; padding: 26px 24px; font-size: 0.9rem; }
+
+  @media (max-width: 760px) {
+    section { padding: 52px 0; }
+    .hero { padding: 64px 0; }
+    .grade.tres, .grade.duas { grid-template-columns: 1fr; }
+    .botao { width: 100%; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <section class="hero">
+    <div class="container">
+      <span class="rotulo">Proposta Comercial · Jessy-Linda</span>
+      <h1>Nenhum atendimento esquecido. Nenhuma oportunidade perdida.</h1>
+      <p>Um sistema com Inteligência Artificial para registrar, acompanhar e transformar cada atendimento em resultado.</p>
+      <a class="botao" href="https://wa.me/5511984775286?text=Oi%2C%20vi%20a%20proposta%20para%20a%20empresa%20Jessy-Linda%20e%20quero%20fechar%20o%20projeto." target="_blank" rel="noopener">Fechar proposta</a>
+    </div>
+  </section>
+</header>
+
+<main>
+
+  <section class="necessidade">
+    <div class="container">
+      <span class="rotulo">Diagnóstico</span>
+      <h2>Entendendo sua necessidade</h2>
+      <p class="intro">A Jessy-Linda precisa organizar seus atendimentos em um só lugar, saber quando retornar a cada cliente e acompanhar os números do negócio de forma visual.</p>
+      <div class="grade tres">
+        <article class="cartao">
+          <h3>Cadastro de atendimentos</h3>
+          <p>Registrar cada atendimento de forma padronizada e fácil de consultar.</p>
+        </article>
+        <article class="cartao">
+          <h3>Data de follow-up</h3>
+          <p>Definir quando retornar o contato, sem depender da memória ou de anotações soltas.</p>
+        </article>
+        <article class="cartao">
+          <h3>Dashboard integrado</h3>
+          <p>Visualizar os indicadores dos atendimentos para decidir com base em dados.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="solucoes">
+    <div class="container">
+      <span class="rotulo">O que vamos entregar</span>
+      <h2>Soluções</h2>
+      <p class="intro">Um sistema simples de usar, que reúne registro, acompanhamento e análise.</p>
+      <div class="grade duas">
+        <article class="cartao">
+          <span class="numero">1</span>
+          <h3>Cadastro centralizado</h3>
+          <p>Ficha de atendimento com dados do cliente, assunto, status, responsável e histórico, com busca e filtros.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero">2</span>
+          <h3>Agenda de follow-up</h3>
+          <p>Data de retorno em cada atendimento, com destaque para o que vence hoje e o que está atrasado.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero">3</span>
+          <h3>Dashboard integrado</h3>
+          <p>Painel com volume de atendimentos, status, follow-ups pendentes e evolução por período.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero">4</span>
+          <h3>Apoio com I.A.</h3>
+          <p>Resumo do histórico do cliente e sugestão de mensagem de retorno, sempre revisada por você antes do envio.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="rotulo">Valores</span>
+      <h2>Investimento</h2>
+      <div class="grade duas">
+        <article class="cartao preco">
+          <h3>Implantação</h3>
+          <strong class="valor">R$ 2.500,00</strong>
+          <p>Desenvolvimento e configuração do sistema.</p>
+        </article>
+        <article class="cartao preco">
+          <h3>Acesso por usuário</h3>
+          <strong class="valor">R$ 150,00</strong>
+          <p>Valor para cada usuário com acesso ao sistema.</p>
+        </article>
+      </div>
+      <p class="prazo">Prazo de desenvolvimento: <strong>15 dias úteis</strong></p>
+    </div>
+  </section>
+
+  <section class="contato">
+    <div class="container">
+      <h2>Vamos começar?</h2>
+      <p class="intro">Feche a proposta ou fale comigo para esclarecer qualquer ponto.</p>
+      <div class="acoes">
+        <a class="botao" href="https://wa.me/5511984775286?text=Oi%2C%20vi%20a%20proposta%20para%20a%20empresa%20Jessy-Linda%20e%20quero%20fechar%20o%20projeto." target="_blank" rel="noopener">Fechar proposta</a>
+        <a class="botao contorno" href="https://wa.me/5511984775286?text=Oi%2C%20vi%20a%20proposta%20para%20a%20empresa%20Jessy-Linda%20e%20gostaria%20de%20tirar%20algumas%20d%C3%BAvidas." target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>Proposta Comercial · Preparada para Jessy-Linda</footer>
+
+</body>
+</html>
